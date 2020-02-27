@@ -1,0 +1,8 @@
+OnChanges
+OnInit
+DoCheck
+AfterContentInit
+AfterContentChecked
+AfterViewInit
+AfterViewChecked
+OnDestroy
